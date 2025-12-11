@@ -1,0 +1,11 @@
+node_modules
+dist
+.DS_Store
+*.log
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+.vite/deps_temp_20677807/axios.js
+/.vite
